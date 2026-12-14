@@ -87,15 +87,15 @@ java -cp out com.redis.stress.InteractiveClient
 ```
 
 ```
-> SET name Mohan EX 60
+> SET name Datta EX 60
 OK
 > GET name
-"Mohan"
+"Datta"
 > HSET user:1 name Mohan age 21 city Hyderabad
 (integer) 3
 > HGETALL user:1
 1) "name"
-2) "Mohan"
+2) "Datta"
 3) "age"
 4) "21"
 5) "city"
@@ -228,9 +228,8 @@ Known issues:
 
 ## Contributors
 
-- **Mohan**
-Kishore 
 Aslam
+Sravani
 
 Built as an Operating Systems course project.
 
