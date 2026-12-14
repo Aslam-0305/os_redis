@@ -1,0 +1,23 @@
+# Compiled output
+out/
+target/
+*.class
+
+# Build artifacts
+sources.txt
+
+# AOF persistence file (runtime data, not source)
+*.aof
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Microsoft Office lock files
+~$*
